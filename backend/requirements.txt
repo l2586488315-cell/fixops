@@ -1,0 +1,10 @@
+fastapi==0.162.5
+uvicorn==0.54.0
+SQLAlchemy==2.0.59
+asyncmy==0.3.0
+pydantic==2.14.4
+pydantic-settings==2.15.0
+python-jose==3.5.0
+passlib==1.9.6
+bcrypt==5.1.0
+python-multipart==0.0.32
